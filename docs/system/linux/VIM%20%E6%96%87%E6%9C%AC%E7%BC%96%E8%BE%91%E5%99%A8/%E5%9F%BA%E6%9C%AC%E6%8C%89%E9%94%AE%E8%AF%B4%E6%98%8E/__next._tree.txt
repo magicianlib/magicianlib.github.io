@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/04ukb53i92v09.css","style"]
+:HL["/_next/static/chunks/3u0lct2mvkos7.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":128}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"system/linux/VIM%2520%25E6%2596%2587%25E6%259C%25AC%25E7%25BC%2596%25E8%25BE%2591%25E5%2599%25A8/%25E5%259F%25BA%25E6%259C%25AC%25E6%258C%2589%25E9%2594%25AE%25E8%25AF%25B4%25E6%2598%258E","s":[]},"h":32,"c":"$Q3"}]]
+1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
+0:{"b":"LLjnnawfIGNx-GHB_v4Wp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
